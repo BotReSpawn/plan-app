@@ -1,3 +1,5 @@
+// Test setup for React Testing Library matchers.
+// Usage: Loaded automatically by CRA before test runs.
 // jest-dom adds custom jest matchers for asserting on DOM nodes.
 // allows you to do things like:
 // expect(element).toHaveTextContent(/react/i)
